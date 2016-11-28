@@ -37,26 +37,26 @@ Apache Tiles正满足我们的要求. 最初的时候, 其作为Struts的一个�
  
 如果想通过一行配置就启动Tile Engine,实现对配置文件的加载, 可以在web.xml配置
 
-	```xml
-	<listener>
-	    <listener-class>org.apache.tiles.extras.complete.CompleteAutoloadTilesListener</listener-class>
-	</listener>
-	```
+```xml
+<listener>
+    <listener-class>org.apache.tiles.extras.complete.CompleteAutoloadTilesListener</listener-class>
+</listener>
+```
 
 此Listener会对`/WEB-INF/tiles*.xml`或对`classpath下/META-INF/tiles*.xml`文件进行匹配
 
 如果在web项目中使用, 需要配置`TilesDispatchServlet`
 
-	```xml
-	<servlet>
-	    <servlet-name>Tiles Dispatch Servlet</servlet-name>
-	    <servlet-class>org.apache.tiles.web.util.TilesDispatchServlet</servlet-class>
-	</servlet>
-	<servlet-mapping>
-	    <servlet-name>Tiles Dispatch Servlet</servlet-name>
-	    <url-pattern>*.tiles</url-pattern>
-	</servlet-mapping>
-	```
+```xml
+<servlet>
+    <servlet-name>Tiles Dispatch Servlet</servlet-name>
+    <servlet-class>org.apache.tiles.web.util.TilesDispatchServlet</servlet-class>
+</servlet>
+<servlet-mapping>
+    <servlet-name>Tiles Dispatch Servlet</servlet-name>
+    <url-pattern>*.tiles</url-pattern>
+</servlet-mapping>
+```
 
 ## 基本使用
 ### Tiles概念
